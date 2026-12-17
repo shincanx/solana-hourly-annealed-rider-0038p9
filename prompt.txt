@@ -1,0 +1,12 @@
+Free Solana Hourly Bars Sprint: 72h Net PnL (Top 10 Paid)
+
+Entrants build an offline, deterministic hourly Solana trading strategy on make.fun's ready `solana-bars-1h` template. Entry is completely free, and the top 10 qualifying strategies share the prize pool.
+
+## How it works
+- Free to enter (`$0.00` entry fee) with 10 paid places
+- Uses the standard `solana-bars-1h` OHLCV replay harness (TypeScript or Python wrapper)
+- It takes entries from the moment it is listed, 06:29:31 UTC on 2026-12-17, until the deadline, 00:00 UTC on 2026-12-19: about 41 hours 30 minutes of entries.
+- Qualifying placement requires deterministic execution across both sandbox runs and finishing strictly above the house `buy-and-hold` baseline
+
+## Scoring
+The house replay template scores each entry on the 72-hour forward hourly Solana bars window collected after the deadline and ranks entries by net PnL, highest first. Exact ties go to the earlier submission receipt. A placement reward requires beating the house baseline (`bars/baselines/buy-and-hold`): that score alone where make.fun's automation finalizes the bounty, and where an admin finalizes it, that score with the 90% intervals of its margin over that baseline per asset and per block of time both above 0.
